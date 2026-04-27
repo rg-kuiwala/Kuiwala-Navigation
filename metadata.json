@@ -1,0 +1,11 @@
+{
+  "name": "GlobeScope HD",
+  "description": "3D High-Definition Live Globe with precision satellite imagery, location exploration, and technical tracking capabilities.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "3D Maps",
+    "Real-time Tracking Interface"
+  ]
+}
